@@ -21,6 +21,8 @@ from urllib.parse import quote_plus
 try:
     import requests
     from bs4 import BeautifulSoup
+import utils.transport
+import utils.session
 except ImportError:
     print("ERROR: Required packages not installed. Run: pip install requests beautifulsoup4")
     sys.exit(1)
